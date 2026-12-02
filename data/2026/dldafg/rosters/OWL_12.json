@@ -1,0 +1,674 @@
+[
+    {
+        "status": "Active",
+        "team": "BUF",
+        "player": "J. Allen",
+        "positions": [
+            "QWRT",
+            "QB",
+            "SFX"
+        ],
+        "points": 4.35,
+        "slot": "QB",
+        "perfect": "QB1"
+    },
+    {
+        "status": "Active",
+        "team": "NYG",
+        "player": "C. Skattebo",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "RB"
+        ],
+        "points": 6.8,
+        "slot": "RB",
+        "perfect": "RB1"
+    },
+    {
+        "status": "Active",
+        "team": "LV",
+        "player": "M. Washington",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "RB"
+        ],
+        "points": 1.9,
+        "slot": "RB",
+        "perfect": "RWT2"
+    },
+    {
+        "status": "Active",
+        "team": "TB",
+        "player": "C. Godwin",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 6.4,
+        "slot": "WR",
+        "perfect": "WR3"
+    },
+    {
+        "status": "Active",
+        "team": "BUF",
+        "player": "K. Shakir",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 4.8,
+        "slot": "WR",
+        "perfect": "RWT1"
+    },
+    {
+        "status": "Active",
+        "team": "DEN",
+        "player": "J. Waddle",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 8.8,
+        "slot": "WR",
+        "perfect": "WR2"
+    },
+    {
+        "status": "Active",
+        "team": "MIN",
+        "player": "T. Hockenson",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "TE",
+            "SFX"
+        ],
+        "points": 18.3,
+        "slot": "TE",
+        "perfect": "TE1"
+    },
+    {
+        "status": "Active",
+        "team": "CAR",
+        "player": "T. Tremble",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "TE",
+            "SFX"
+        ],
+        "points": 1.5,
+        "slot": "TE",
+        "perfect": "SFX1"
+    },
+    {
+        "status": "Active",
+        "team": "CLE",
+        "player": "K. Concepcion",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "WR"
+        ],
+        "points": 9.15,
+        "slot": "RWT",
+        "perfect": "WR1"
+    },
+    {
+        "status": "Active",
+        "team": "CIN",
+        "player": "T. Higgins",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 0.0,
+        "slot": "RWT",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "NYJ",
+        "player": "J. Ruckert",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "TE",
+            "SFX"
+        ],
+        "points": 0.0,
+        "slot": "SFX",
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "KC",
+        "player": "J. Fields",
+        "positions": [
+            "QWRT",
+            "QB",
+            "SFX"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "BAL",
+        "player": "T. Huntley",
+        "positions": [
+            "QWRT",
+            "QB",
+            "SFX"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "CAR",
+        "player": "J. Brooks",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "RB"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "DAL",
+        "player": "M. Davis",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "RB"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "IND",
+        "player": "D. Giddens",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "RB"
+        ],
+        "points": 0.2,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "NE",
+        "player": "L. Larison",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "RB"
+        ],
+        "points": 2.75,
+        "slot": null,
+        "perfect": "RB2"
+    },
+    {
+        "status": "Bench",
+        "team": "KC",
+        "player": "K. Walker III",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "RB"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "ATL",
+        "player": "Z. Branch",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "WR"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "BUF",
+        "player": "J. Palmer",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "NYJ",
+        "player": "I. Williams",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 0.7,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "MIA",
+        "player": "W. Kacmarek",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "TE"
+        ],
+        "points": 2.7,
+        "slot": null,
+        "perfect": "TE2"
+    },
+    {
+        "status": "Bench",
+        "team": "HOU",
+        "player": "F. Moreau",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "TE",
+            "SFX"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "NYJ",
+        "player": "H. Phillips",
+        "positions": [
+            "DT",
+            "ID"
+        ],
+        "points": 0.0,
+        "slot": "DT",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "NO",
+        "player": "C. Wooden",
+        "positions": [
+            "DT",
+            "ID"
+        ],
+        "points": 11.0,
+        "slot": "DT",
+        "perfect": "DT1"
+    },
+    {
+        "status": "Active",
+        "team": "KC",
+        "player": "N. Bolton",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 25.5,
+        "slot": "LB",
+        "perfect": "LB1"
+    },
+    {
+        "status": "Active",
+        "team": "JAX",
+        "player": "F. Oluokun",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 8.0,
+        "slot": "LB",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "DEN",
+        "player": "N. Bonitto",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 14.6,
+        "slot": "ER",
+        "perfect": "ER2"
+    },
+    {
+        "status": "Active",
+        "team": "MIA",
+        "player": "C. Robinson",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 11.0,
+        "slot": "ER",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "HOU",
+        "player": "K. Lassiter",
+        "positions": [
+            "DB",
+            "CB",
+            "ID"
+        ],
+        "points": 8.75,
+        "slot": "CB",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "SF",
+        "player": "D. Lenoir",
+        "positions": [
+            "DB",
+            "CB",
+            "ID"
+        ],
+        "points": 9.75,
+        "slot": "CB",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "NYG",
+        "player": "J. Holland",
+        "positions": [
+            "DB",
+            "S",
+            "ID"
+        ],
+        "points": 20.55,
+        "slot": "S",
+        "perfect": "S1"
+    },
+    {
+        "status": "Active",
+        "team": "PHI",
+        "player": "A. Mukuba",
+        "positions": [
+            "DB",
+            "S",
+            "ID"
+        ],
+        "points": 13.75,
+        "slot": "S",
+        "perfect": "S2"
+    },
+    {
+        "status": "Active",
+        "team": "MIA",
+        "player": "J. Brooks",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 6.0,
+        "slot": "ID",
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "LAR",
+        "player": "B. Fiske",
+        "positions": [
+            "DT",
+            "ID"
+        ],
+        "points": 2.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "GB",
+        "player": "D. Wyatt",
+        "positions": [
+            "DT",
+            "ID"
+        ],
+        "points": 10.0,
+        "slot": null,
+        "perfect": "DT2"
+    },
+    {
+        "status": "Bench",
+        "team": "HOU",
+        "player": "A. Al-Shaair",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "BAL",
+        "player": "T. Buchanan",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 2.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "GB",
+        "player": "Z. Franklin",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "PIT",
+        "player": "P. Wilson",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 11.0,
+        "slot": null,
+        "perfect": "LB2"
+    },
+    {
+        "status": "Bench",
+        "team": "PHI",
+        "player": "A. Epenesa",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "DAL",
+        "player": "D. Ezeiruaku",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 11.45,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "NE",
+        "player": "D. Jones",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 20.6,
+        "slot": null,
+        "perfect": "ER1"
+    },
+    {
+        "status": "Bench",
+        "team": "LAR",
+        "player": "B. Young",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 14.45,
+        "slot": null,
+        "perfect": "ID1"
+    },
+    {
+        "status": "Bench",
+        "team": "PIT",
+        "player": "J. Dean",
+        "positions": [
+            "DB",
+            "CB",
+            "ID"
+        ],
+        "points": 10.25,
+        "slot": null,
+        "perfect": "CB2"
+    },
+    {
+        "status": "Bench",
+        "team": "KC",
+        "player": "L. Sneed",
+        "positions": [
+            "DB",
+            "CB",
+            "ID"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "ATL",
+        "player": "A. Terrell",
+        "positions": [
+            "DB",
+            "CB",
+            "ID"
+        ],
+        "points": 12.25,
+        "slot": null,
+        "perfect": "CB1"
+    },
+    {
+        "status": "Bench",
+        "team": "DET",
+        "player": "B. Branch",
+        "positions": [
+            "DB",
+            "S",
+            "ID"
+        ],
+        "points": 11.5,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "HOU",
+        "player": "C. Bullock",
+        "positions": [
+            "DB",
+            "S",
+            "ID"
+        ],
+        "points": 8.75,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "GB",
+        "player": "X. McKinney",
+        "positions": [
+            "DB",
+            "S",
+            "ID"
+        ],
+        "points": 7.5,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "SF",
+        "player": "E. Pineiro",
+        "positions": [
+            "K"
+        ],
+        "points": 6.0,
+        "slot": "K",
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "BUF",
+        "player": "T. Bass",
+        "positions": [
+            "K"
+        ],
+        "points": 9.0,
+        "slot": null,
+        "perfect": "K1"
+    }
+]

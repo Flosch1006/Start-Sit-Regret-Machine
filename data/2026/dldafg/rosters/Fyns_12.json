@@ -1,0 +1,705 @@
+[
+    {
+        "status": "Active",
+        "team": "ATL",
+        "player": "M. Penix Jr.",
+        "positions": [
+            "QWRT",
+            "QB",
+            "SFX"
+        ],
+        "points": 8.45,
+        "slot": "QB",
+        "perfect": "SFX1"
+    },
+    {
+        "status": "Active",
+        "team": "DEN",
+        "player": "J. Coleman",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "RB"
+        ],
+        "points": 11.2,
+        "slot": "RB",
+        "perfect": "RB1"
+    },
+    {
+        "status": "Active",
+        "team": "CLE",
+        "player": "Q. Judkins",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "RB"
+        ],
+        "points": 7.6,
+        "slot": "RB",
+        "perfect": "RB2"
+    },
+    {
+        "status": "Active",
+        "team": "NO",
+        "player": "C. Olave",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 16.4,
+        "slot": "WR",
+        "perfect": "WR2"
+    },
+    {
+        "status": "Active",
+        "team": "SEA",
+        "player": "J. Smith-Njigba",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 23.3,
+        "slot": "WR",
+        "perfect": "WR1"
+    },
+    {
+        "status": "Active",
+        "team": "NO",
+        "player": "J. Tyson",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 5.3,
+        "slot": "WR",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "LV",
+        "player": "M. Mayer",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "TE",
+            "SFX"
+        ],
+        "points": 18.3,
+        "slot": "TE",
+        "perfect": "TE1"
+    },
+    {
+        "status": "Active",
+        "team": "CAR",
+        "player": "D. Waller",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "TE",
+            "SFX"
+        ],
+        "points": 2.4,
+        "slot": "TE",
+        "perfect": "TE2"
+    },
+    {
+        "status": "Active",
+        "team": "JAX",
+        "player": "J. Cameron",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "WR"
+        ],
+        "points": 8.3,
+        "slot": "RWT",
+        "perfect": "RWT2"
+    },
+    {
+        "status": "Active",
+        "team": "CHI",
+        "player": "K. Raymond",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 3.5,
+        "slot": "RWT",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "LAC",
+        "player": "D. Uiagalelei",
+        "positions": [
+            "QWRT",
+            "QB",
+            "SFX"
+        ],
+        "points": 4.95,
+        "slot": "SFX",
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "LAC",
+        "player": "J. Herbert",
+        "positions": [
+            "QWRT",
+            "QB",
+            "SFX"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "PIT",
+        "player": "M. Rudolph",
+        "positions": [
+            "QWRT",
+            "QB",
+            "SFX"
+        ],
+        "points": 11.1,
+        "slot": null,
+        "perfect": "QB1"
+    },
+    {
+        "status": "Bench",
+        "team": "GB",
+        "player": "K. Johnson",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "RB"
+        ],
+        "points": 3.7,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "BUF",
+        "player": "T. Johnson",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "RB"
+        ],
+        "points": 2.2,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "CIN",
+        "player": "S. Perine",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "RB"
+        ],
+        "points": 7.4,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "LAR",
+        "player": "T. Atwell",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "BAL",
+        "player": "R. Bateman",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "HOU",
+        "player": "M. Harrison",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 14.3,
+        "slot": null,
+        "perfect": "WR3"
+    },
+    {
+        "status": "Bench",
+        "team": "KC",
+        "player": "X. Worthy",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "SFX",
+            "WR"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "NO",
+        "player": "J. Johnson",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "TE",
+            "SFX"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "HOU",
+        "player": "C. Stover",
+        "positions": [
+            "RWT",
+            "QWRT",
+            "TE",
+            "SFX"
+        ],
+        "points": 1.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "JAX",
+        "player": "T. Hunter",
+        "positions": [
+            "DB",
+            "RWT",
+            "SFX",
+            "WR",
+            "ID",
+            "QWRT",
+            "CB"
+        ],
+        "points": 4.8,
+        "slot": "WR",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "TB",
+        "player": "A. Robinson",
+        "positions": [
+            "DT",
+            "ID"
+        ],
+        "points": 2.0,
+        "slot": "DT",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "MIN",
+        "player": "L. Rodriguez",
+        "positions": [
+            "DT",
+            "ID"
+        ],
+        "points": 6.0,
+        "slot": "DT",
+        "perfect": "DT2"
+    },
+    {
+        "status": "Active",
+        "team": "WAS",
+        "player": "S. Styles",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 8.0,
+        "slot": "LB",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "SF",
+        "player": "F. Warner",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 11.0,
+        "slot": "LB",
+        "perfect": "LB2"
+    },
+    {
+        "status": "Active",
+        "team": "CAR",
+        "player": "J. Phillips",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 14.4,
+        "slot": "ER",
+        "perfect": "ER2"
+    },
+    {
+        "status": "Active",
+        "team": "PIT",
+        "player": "T. Watt",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 15.0,
+        "slot": "ER",
+        "perfect": "ER1"
+    },
+    {
+        "status": "Active",
+        "team": "SEA",
+        "player": "N. Emmanwori",
+        "positions": [
+            "DB",
+            "CB",
+            "ID"
+        ],
+        "points": 5.75,
+        "slot": "CB",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "JAX",
+        "player": "T. Hunter",
+        "positions": [
+            "DB",
+            "RWT",
+            "SFX",
+            "WR",
+            "ID",
+            "QWRT",
+            "CB"
+        ],
+        "points": 10.0,
+        "slot": "CB",
+        "perfect": "RWT1"
+    },
+    {
+        "status": "Active",
+        "team": "DAL",
+        "player": "C. Downs",
+        "positions": [
+            "DB",
+            "S",
+            "ID"
+        ],
+        "points": 9.0,
+        "slot": "S",
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "PIT",
+        "player": "R. Spears-Jennings",
+        "positions": [
+            "DB",
+            "S",
+            "ID"
+        ],
+        "points": 9.5,
+        "slot": "S",
+        "perfect": "S2"
+    },
+    {
+        "status": "Active",
+        "team": "TEN",
+        "player": "C. Gray",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 9.0,
+        "slot": "ID",
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "PIT",
+        "player": "K. Benton",
+        "positions": [
+            "DT",
+            "ID"
+        ],
+        "points": 9.0,
+        "slot": null,
+        "perfect": "DT1"
+    },
+    {
+        "status": "Bench",
+        "team": "ARI",
+        "player": "W. Nolen",
+        "positions": [
+            "DT",
+            "ID"
+        ],
+        "points": 2.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "PHI",
+        "player": "J. Campbell",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 12.0,
+        "slot": null,
+        "perfect": "LB1"
+    },
+    {
+        "status": "Bench",
+        "team": "ATL",
+        "player": "D. Deablo",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 6.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "WAS",
+        "player": "F. Luvu",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 9.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "KC",
+        "player": "D. Tranquill",
+        "positions": [
+            "LB",
+            "ID"
+        ],
+        "points": 8.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "TB",
+        "player": "R. Bain",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 2.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "GB",
+        "player": "D. Dennis-Sutton",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 2.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "CIN",
+        "player": "M. Murphy",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 6.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "ARI",
+        "player": "D. Robinson",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 5.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "CLE",
+        "player": "J. Verse",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 10.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "SF",
+        "player": "M. Williams",
+        "positions": [
+            "ID",
+            "ER"
+        ],
+        "points": 10.45,
+        "slot": null,
+        "perfect": "ID1"
+    },
+    {
+        "status": "Bench",
+        "team": "NE",
+        "player": "M. Jones",
+        "positions": [
+            "DB",
+            "CB",
+            "ID"
+        ],
+        "points": 15.05,
+        "slot": null,
+        "perfect": "CB1"
+    },
+    {
+        "status": "Bench",
+        "team": "LAR",
+        "player": "Q. Lake",
+        "positions": [
+            "DB",
+            "CB",
+            "ID"
+        ],
+        "points": 14.9,
+        "slot": null,
+        "perfect": "CB2"
+    },
+    {
+        "status": "Bench",
+        "team": "MIN",
+        "player": "I. Rodgers",
+        "positions": [
+            "DB",
+            "CB",
+            "ID"
+        ],
+        "points": 0.0,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "KC",
+        "player": "J. Hicks",
+        "positions": [
+            "DB",
+            "S",
+            "ID"
+        ],
+        "points": 2.5,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Bench",
+        "team": "DET",
+        "player": "K. Joseph",
+        "positions": [
+            "DB",
+            "S",
+            "ID"
+        ],
+        "points": 12.75,
+        "slot": null,
+        "perfect": "S1"
+    },
+    {
+        "status": "Bench",
+        "team": "NYG",
+        "player": "T. Nubin",
+        "positions": [
+            "DB",
+            "S",
+            "ID"
+        ],
+        "points": 2.5,
+        "slot": null,
+        "perfect": null
+    },
+    {
+        "status": "Active",
+        "team": "PIT",
+        "player": "C. Boswell",
+        "positions": [
+            "K"
+        ],
+        "points": 8.0,
+        "slot": "K",
+        "perfect": "K1"
+    },
+    {
+        "status": "Bench",
+        "team": "ARI",
+        "player": "C. Ryland",
+        "positions": [
+            "K"
+        ],
+        "points": 4.0,
+        "slot": null,
+        "perfect": null
+    }
+]

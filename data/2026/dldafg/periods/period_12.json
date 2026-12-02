@@ -1,0 +1,86 @@
+[
+    {
+        "Team": "EDE",
+        "period": "Week 12",
+        "actual": 231.42,
+        "perfect": 294.22,
+        "delta": 62.8
+    },
+    {
+        "Team": "WEC",
+        "period": "Week 12",
+        "actual": 303.5,
+        "perfect": 366.85,
+        "delta": 63.35
+    },
+    {
+        "Team": "OWL",
+        "period": "Week 12",
+        "actual": 196.9,
+        "perfect": 240.4,
+        "delta": 43.5
+    },
+    {
+        "Team": "BRLR",
+        "period": "Week 12",
+        "actual": 316.1,
+        "perfect": 405.05,
+        "delta": 88.95
+    },
+    {
+        "Team": "DFT",
+        "period": "Week 12",
+        "actual": 273.65,
+        "perfect": 327.8,
+        "delta": 54.15
+    },
+    {
+        "Team": "RP",
+        "period": "Week 12",
+        "actual": 290.8,
+        "perfect": 333.65,
+        "delta": 42.85
+    },
+    {
+        "Team": "MaMi",
+        "period": "Week 12",
+        "actual": 226.7,
+        "perfect": 345.45,
+        "delta": 118.75
+    },
+    {
+        "Team": "BoBa",
+        "period": "Week 12",
+        "actual": 217.3,
+        "perfect": 314.42,
+        "delta": 97.12
+    },
+    {
+        "Team": "MiCo",
+        "period": "Week 12",
+        "actual": 278.93,
+        "perfect": 313.38,
+        "delta": 34.45
+    },
+    {
+        "Team": "Fyns",
+        "period": "Week 12",
+        "actual": 222.15,
+        "perfect": 269.4,
+        "delta": 47.25
+    },
+    {
+        "Team": "AlVi",
+        "period": "Week 12",
+        "actual": 200.95,
+        "perfect": 301.05,
+        "delta": 100.1
+    },
+    {
+        "Team": "MMs",
+        "period": "Week 12",
+        "actual": 233.22,
+        "perfect": 343.5,
+        "delta": 110.28
+    }
+]
